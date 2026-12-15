@@ -9,7 +9,7 @@
     <h1 align="center"><u><big>Makeup helps</big></u></h1>
 
     <h2><i>Máscaras de pestañas</i></h2>
-
+    
     <img src="Imagenes/bad_gal.jpg" width="300" height="300" border="5"><br>
     <table>
         <tr><td><b>Benefit BADgal BANG!</b></td></tr>
